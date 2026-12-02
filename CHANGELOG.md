@@ -8,6 +8,8 @@ Format [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/), numérotation [
 
 - Skill `kit-worktime` : le temps passé avec Claude Code sur les derniers jours (`/kit-worktime 2` pour hier et aujourd'hui), en frise par demi-heure et en un tableau par jour (projet, activité, date, début, fin, durée), à reporter dans un emploi du temps. Son script lit l'heure des messages, le dossier et le titre des sessions, jamais leur contenu.
 
+## [1.4.0] - 2026-12-02
+
 ### Modifié
 
 - `rules/project.md` : ce qui manque à un autre projet s'écrit dans un message, plutôt que d'être corrigé d'ici. Claude le dépose dans le `dev/messages/` de l'autre projet (`AAAA-MM-JJ_projet.md`), sans rien toucher d'autre là-bas, et peut le compléter tant que l'autre projet ne l'a pas committé. Le projet qui le reçoit le committe tel quel, puis ses points partent dans `ROADMAP.md` ou `dev/decisions.md`. Tiré d'un échange entre deux projets, où des messages déposés à la racine de l'autre se retouchaient après coup, et où leur rangement avait cassé les renvois de l'expéditeur.
@@ -53,7 +55,8 @@ Format [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/), numérotation [
 - Skills `kit-start`, `kit-end`, `kit-clean` et `kit-audit`, lancés seulement à la demande : reprendre le contexte, mettre à plat une session, nettoyer un projet, faire un audit daté.
 - Installation en quatre étapes, la même pour chaque règle et chaque skill, dans le README.
 
-[Non publié]: https://github.com/lou-heraut/claude-code-kit/compare/v1.3.0...HEAD
+[Non publié]: https://github.com/lou-heraut/claude-code-kit/compare/v1.4.0...HEAD
+[1.4.0]: https://github.com/lou-heraut/claude-code-kit/releases/tag/v1.4.0
 [1.3.0]: https://github.com/lou-heraut/claude-code-kit/releases/tag/v1.3.0
 [1.2.0]: https://github.com/lou-heraut/claude-code-kit/releases/tag/v1.2.0
 [1.1.0]: https://github.com/lou-heraut/claude-code-kit/releases/tag/v1.1.0

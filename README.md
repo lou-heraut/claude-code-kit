@@ -16,7 +16,7 @@ Les skills, lancés à la demande :
 - `/kit-end` : terminer une session en mettant à plat ce qu'elle a apporté.
 - `/kit-clean` : une passe de nettoyage sur le projet.
 - `/kit-audit` : un état des lieux daté, avec recherche de ce qui se fait ailleurs.
-- `/kit-worktime` : le temps passé avec Claude sur les derniers jours, en frise et en tableau à reporter dans un emploi du temps.
+- `/kit-worktime` : le temps passé avec Claude sur les derniers jours, en frise et en tableau à reporter dans un emploi du temps. En essai, pas encore dans une version.
 
 État au 7 octobre 2026, avec Claude Code 2.1.292.
 
