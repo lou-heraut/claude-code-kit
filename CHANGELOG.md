@@ -8,10 +8,6 @@ Format [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/), numérotation [
 
 - Skill `kit-worktime` : le temps passé avec Claude Code sur les derniers jours (`/kit-worktime 2` pour hier et aujourd'hui), en frise par demi-heure et en un tableau par jour (projet, activité, date, début, fin, durée), à reporter dans un emploi du temps. Son script lit l'heure des messages, le dossier et le titre des sessions, jamais leur contenu.
 
-### Modifié
-
-- `rules/project.md` : la suite d'un message entre projets. Un message que git ne suit pas encore vient d'arriver, et Claude le lit et l'annonce. Chaque trace de ses points le cite, jusqu'au `CHANGELOG.md`, où le projet qui l'a écrit vient lire la suite. On ne lui écrit pas de réponse, et quand sa roadmap n'a pas suivi, Claude le dit à l'utilisateur. Un projet dont le `CLAUDE.md` interdit de signaler les fichiers non suivis a besoin d'une exception pour `dev/messages/`, sans quoi un message arrivé passe inaperçu une fois sur deux.
-
 ## [1.4.0] - 2026-12-02
 
 ### Modifié
