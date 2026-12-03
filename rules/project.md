@@ -30,7 +30,9 @@ Les sources commencent en fin de README, puis passent dans `dev/references.md` q
 
 Le nom des plans, des audits et des messages commence par la date, pour qu'un simple listing les range dans l'ordre. Un audit ne change plus une fois écrit : ses tâches partent dans `ROADMAP.md`.
 
-Quand le travail ici relève ce qui manque à un autre projet, Claude le lui écrit dans un message plutôt que de le corriger d'ici : les faits avec leur source (fichier, ligne, mesure), le besoin, des pistes sans trancher à sa place. Il le dépose dans le `dev/messages/` de l'autre projet, nommé par la date et le nom du projet qui écrit, sans rien toucher d'autre là-bas. Tant que l'autre projet ne l'a pas committé, il peut le compléter. Dans le projet qui le reçoit, Claude le committe tel quel, à sa place, puis le message ne change plus. Ses points partent dans `ROADMAP.md`, ou dans `dev/decisions.md` quand ils sont écartés.
+Quand le travail ici relève ce qui manque à un autre projet, Claude le lui écrit dans un message plutôt que de le corriger d'ici : les faits avec leur source (fichier, ligne, mesure), le besoin, des pistes sans trancher à sa place. Il le dépose dans le `dev/messages/` de l'autre projet, nommé par la date et le nom du projet qui écrit, sans rien toucher d'autre là-bas. Tant que l'autre projet ne l'a pas committé, il peut le compléter.
+
+Un message que git ne suit pas encore vient d'arriver. Claude le lit, en dit l'objet à l'utilisateur, puis le committe tel quel, à sa place, et le message ne change plus. Ses points partent dans `ROADMAP.md`, ou dans `dev/decisions.md` quand ils sont écartés, et chaque trace le cite, jusqu'au `CHANGELOG.md`. Le projet qui l'a écrit vient y lire la suite donnée, quand il reprend ce qui en dépend. Un message porte donc une demande nouvelle, jamais la suite d'une autre. Quand la roadmap de l'autre projet n'a pas encore suivi, Claude le dit à l'utilisateur plutôt que de lui écrire.
 
 ## Les versions
 
